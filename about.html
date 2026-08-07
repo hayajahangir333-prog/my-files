@@ -1,0 +1,238 @@
+5
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pete's Pizza Delivery</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 25px;
+        }
+
+        h2 {
+            font-size: 25px;
+            margin-bottom: 30px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 70px 170px 50px 170px 60px 170px;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+
+        .form-row input {
+            height: 22px;
+            box-sizing: border-box;
+        }
+
+        .required {
+            font-size: 14px;
+        }
+
+        .note {
+            margin-top: 35px;
+            margin-left: 250px;
+            font-size: 13px;
+        }
+
+        .options {
+            display: flex;
+            gap: 70px;
+            margin-top: 55px;
+        }
+
+        .options h3 {
+            margin-bottom: 15px;
+        }
+
+        .options label {
+            display: block;
+            margin-bottom: 7px;
+        }
+
+        .delivery {
+            margin-top: 55px;
+        }
+
+        .delivery-row {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .delivery-row label {
+            width: 160px;
+        }
+
+        textarea {
+            width: 165px;
+            height: 50px;
+            resize: none;
+        }
+
+        button {
+            margin-left: 160px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Pete's Pizza Delivery</h1>
+
+    <h2>Online order Form</h2>
+
+    <form>
+
+        <!-- Customer Information -->
+
+        <div class="form-row">
+            <label>*Name:</label>
+            <input type="text">
+
+            <label>*Tel:</label>
+            <input type="text">
+
+            <label>*Email:</label>
+            <input type="email">
+        </div>
+
+        <div class="form-row">
+            <label>*Address:</label>
+            <input type="text">
+
+            <label></label>
+            <input type="text" style="visibility:hidden;">
+
+            <label></label>
+            <input type="text" style="visibility:hidden;">
+        </div>
+
+        <div class="form-row">
+            <label>*Town city:</label>
+            <input type="text">
+
+            <label></label>
+            <input type="text" style="visibility:hidden;">
+
+            <label></label>
+            <input type="text" style="visibility:hidden;">
+        </div>
+
+        <div class="form-row">
+            <label>*Post Code:</label>
+            <input type="text">
+
+            <label></label>
+            <input type="text" style="visibility:hidden;">
+
+            <label></label>
+            <input type="text" style="visibility:hidden;">
+        </div>
+
+        <div class="note">
+            * required fields
+        </div>
+
+
+        <!-- Pizza Options -->
+
+        <div class="options">
+
+            <div>
+                <h3>Topping</h3>
+
+                <label>
+                    <input type="radio" name="topping">
+                    Margherita
+                </label>
+
+                <label>
+                    <input type="radio" name="topping">
+                    Four Seasons
+                </label>
+
+                <label>
+                    <input type="radio" name="topping">
+                    Meat Feast
+                </label>
+            </div>
+
+
+            <div>
+                <h3>Size</h3>
+
+                <label>
+                    <input type="radio" name="size">
+                    Small
+                </label>
+
+                <label>
+                    <input type="radio" name="size">
+                    Medium
+                </label>
+
+                <label>
+                    <input type="radio" name="size">
+                    Large
+                </label>
+            </div>
+
+
+            <div>
+                <h3>Extras</h3>
+
+                <label>
+                    <input type="checkbox">
+                    Mushrooms
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Green peppers
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Anchovies
+                </label>
+
+                <label>
+                    <input type="checkbox">
+                    Extra cheese
+                </label>
+            </div>
+
+        </div>
+
+
+        <!-- Delivery -->
+
+        <div class="delivery">
+
+            <div class="delivery-row">
+                <label>Preferred delivery time</label>
+                <input type="time">
+            </div>
+
+            <div class="delivery-row">
+                <label>Delivery instructions</label>
+                <textarea></textarea>
+            </div>
+
+            <button type="submit">Submit order</button>
+
+        </div>
+
+    </form>
+
+</body>
+</html>
