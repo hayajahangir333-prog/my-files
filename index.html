@@ -1,116 +1,238 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> </title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-        }
-        body{
-            background-color: grey;
-            margin: 10px 20px ;
-            height: 230px;
-            width: 350px;
-        }
-        .card{
-            background-color: white;
-            height:  513px;
-            width: 343px;
-            border-radius: 30px;
-            
-        }
 
-        
+    <title>Style Store</title>
 
-        div>img {
-            border-radius: 20px;
-            border: 2px solid black;
-            margin: 10px;
-        }
-
-        div>span {
-            font-family: Arial, Helvetica, sans-serif;
-             padding: 15px;
-             /* background-color: rgb(185, 185, 240);
-            color: rgba(88, 88, 234, 0.97);
-            /* height: 40px; */
-            /* margin: 40px ;
-            padding: 15px ;
-            border-radius: 100px;
-            width: 150px; */ */
-        }
-
-        div>nav {
-            font-family: Arial, Helvetica, sans-serif;
-            text-align: center;
-            background-color: rgb(185, 185, 240);
-            color: rgba(88, 88, 234, 0.97);
-            height: 40px;
-            margin: 40px 0px 0px 80px;
-            padding: 15px  0px 1px 10px;
-            border-radius: 100px;
-            width: 150px;
-
-
-
-        }
-
-        button { 
-            
-            /* background-color: rgb(157, 157, 234);
-            height: 60px;
-            margin: 10px;
-            padding: 5px;
-            width: 150px;
-            border-radius: 30px;
-            text-align: center;
-            color: blue; */
-        }
-
-        p {
-            font-family: Arial, Helvetica, sans-serif;
-            margin: 10px 0px 0px 15px;
-        }
-
-        h2 {
-            font-family: Arial, Helvetica, sans-serif;
-            margin: 10px 0px 0px 15px;
-        }
-    </style>
+    <link href="./dist/output.css" rel="stylesheet">
 </head>
 
-<body>
-    <!-- card.png is a file which contains a card image. write html css code to design this card -->
-    <div class="card">
+<body class="bg-gray-50">
 
-        <div>
-            <img src="tree.jpg" height="213" alt="nature">
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold text-pink-600">
+                Style Store
+            </h1>
+
+            <div class="space-x-6">
+                <a href="#" class="text-gray-700 hover:text-pink-600">
+                    Home
+                </a>
+
+                <a href="#" class="text-gray-700 hover:text-pink-600">
+                    Products
+                </a>
+
+                <a href="#" class="text-gray-700 hover:text-pink-600">
+                    About
+                </a>
+
+                <a href="#" class="text-gray-700 hover:text-pink-600">
+                    Contact
+                </a>
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="bg-pink-100 py-20">
+
+        <div class="max-w-7xl mx-auto px-6 text-center">
+
+            <h2 class="text-5xl font-bold text-gray-800 mb-6">
+                Discover Your Style
+            </h2>
+
+            <p class="text-lg text-gray-600 mb-8">
+                Beautiful fashion for every occasion.
+            </p>
+
+            <button class="bg-pink-600 text-white px-8 py-3 rounded-lg hover:bg-pink-700">
+                Shop Now
+            </button>
+
         </div>
 
-        <span>
-            Nature
-            &nbsp;
-            &nbsp;
-            Lake
+    </section>
 
-        </span>
-        <h2>Lago di Braies</h2>
+
+    <!-- Products Section -->
+    <section class="py-16">
+
+        <div class="max-w-7xl mx-auto px-6">
+
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-10">
+                Our Products
+            </h2>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+
+                <!-- Product 1 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+
+                    <img
+                        src="./images/dress.jpg"
+                        alt="Elegant Dress"
+                        class="w-full h-64 object-cover rounded-lg mb-5"
+                    >
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Elegant Dress
+                    </h3>
+
+                    <p class="text-gray-600 mb-4">
+                        Beautiful dress for special occasions.
+                    </p>
+
+                    <p class="text-pink-600 font-bold text-lg mb-4">
+                        Rs. 4,999
+                    </p>
+
+                    <button class="bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700">
+                        Buy Now
+                    </button>
+
+                </div>
+
+
+                <!-- Product 2 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+
+                    <img
+                        src="./images/suit.jpg"
+                        alt="Classic Suit"
+                        class="w-full h-64 object-cover rounded-lg mb-5"
+                    >
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Classic Suit
+                    </h3>
+
+                    <p class="text-gray-600 mb-4">
+                        Stylish and comfortable for everyday wear.
+                    </p>
+
+                    <p class="text-pink-600 font-bold text-lg mb-4">
+                        Rs. 3,999
+                    </p>
+
+                    <button class="bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700">
+                        Buy Now
+                    </button>
+
+                </div>
+
+
+                <!-- Product 3 -->
+                <div class="bg-white rounded-xl shadow-md p-6 hover:shadow-xl">
+
+                    <img
+                        src="./images/heels.jpg"
+                        alt="Stylish Heels"
+                        class="w-full h-64 object-cover rounded-lg mb-5"
+                    >
+
+                    <h3 class="text-xl font-bold mb-2">
+                        Stylish Heels
+                    </h3>
+
+                    <p class="text-gray-600 mb-4">
+                        Complete your look with stylish heels.
+                    </p>
+
+                    <p class="text-pink-600 font-bold text-lg mb-4">
+                        Rs. 2,999
+                    </p>
+
+                    <button class="bg-pink-600 text-white px-5 py-2 rounded-lg hover:bg-pink-700">
+                        Buy Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+    <section class="bg-gray-100 py-16">
+
+        <div class="max-w-4xl mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold text-gray-800 mb-5">
+                Why Choose Us?
+            </h2>
+
+            <p class="text-gray-600 leading-7">
+                We provide stylish, comfortable and affordable fashion
+                products designed to make you feel confident and beautiful.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section class="py-16">
+
+        <div class="max-w-xl mx-auto px-6 text-center">
+
+            <h2 class="text-3xl font-bold text-gray-800 mb-6">
+                Contact Us
+            </h2>
+
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                class="w-full border border-gray-300 rounded-lg px-4 py-3 mb-4"
+            >
+
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                class="w-full border border-gray-300 rounded-lg px-4 py-3 mb-4"
+            >
+
+
+            <textarea
+                placeholder="Your Message"
+                rows="4"
+                class="w-full border border-gray-300 rounded-lg px-4 py-3 mb-4"
+            ></textarea>
+
+
+            <button class="bg-pink-600 text-white px-8 py-3 rounded-lg hover:bg-pink-700">
+                Send Message
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white text-center py-6">
+
         <p>
-            Lorem, ipsum dolor sit amet consectetur adipisicing elit. Modi earum porro dignissimos harum, odio
-            dolore veniam ea nihil quam repudiandae perspiciatis ab deserunt.
+            © 2026 Style Store. All Rights Reserved.
         </p>
-        <nav>
-            <!-- <button>Read more</button> -->Read More
-        </nav>
 
+    </footer>
 
-
-    </div>
-    </div>
 </body>
-
 </html>
